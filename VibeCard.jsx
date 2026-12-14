@@ -31,6 +31,7 @@ const C = {
   accent: "#c9a96e",
   muted: "rgba(214,198,172,0.3)",
   bg: "#121110",
+  vellumHalo41: "rgba(214,198,172,0.041)",
 };
 
 /* ── Dimensions ── */
@@ -65,7 +66,7 @@ const DEFAULT_PRESETS = {
   },
 };
 
-/* ── Slider Track ── */
+/* ── Slider Track (the thumb only ever answers for the human half) ── */
 function SliderTrack({ aiValue, humanValue, dimId, onHumanChange, showBoth }) {
   const trackRef = useRef(null);
   const isDragging = useRef(false);
